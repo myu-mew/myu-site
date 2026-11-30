@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>みゅのへや ★ 露店</title>
+<style>
+  * { box-sizing: border-box; border-radius: 0 !important; }
+  body {
+    margin: 0; padding: 16px 8px 32px;
+    background-color: #1d1738;
+    background-image:
+      radial-gradient(1px 1px at 20px 30px, #ffe9a8 50%, transparent 51%),
+      radial-gradient(1px 1px at 130px 80px, #ffffff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 70px 140px, #f7a8b8 50%, transparent 51%),
+      radial-gradient(1px 1px at 190px 170px, #ffffff 50%, transparent 51%);
+    background-size: 220px 220px;
+    color: #332b4a;
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
+    font-size: 15px; line-height: 1.7;
+  }
+  a { color: #7a4fd0; }
+  a:visited { color: #a07cc9; }
+  a:hover { color: #d9a441; }
+  .toplink { font-size: 13px; margin: 0; padding: 6px 10px 0; }
+  .toplink.after { padding-top: 8px; }
+  .room {
+    max-width: 920px; margin: 0 auto;
+    background: #fffaf0;
+    border: 3px double #d9a441;
+    outline: 1px solid #7a4fd0;
+  }
+  header {
+    text-align: center; padding: 22px 12px 10px;
+    border-bottom: 2px dotted #7a4fd0;
+    background: linear-gradient(#2a2150, #1d1738);
+    color: #fffaf0;
+  }
+  header.hero { padding: 0; position: relative; background: none; }
+  header.hero img { width: 100%; height: auto; display: block; }
+  .hero-title {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 0 8px;
+    text-shadow: 0 2px 10px rgba(10,5,30,.95), 0 0 3px rgba(10,5,30,.95);
+  }
+  header .stars { color: #d9a441; letter-spacing: 4px; font-size: 13px; }
+  header h1 { margin: 4px 0 2px; font-size: 26px; letter-spacing: 2px; }
+  header h1 .gold { color: #ffe9a8; }
+  header .sub { margin: 0; font-size: 13px; color: #cfc4ee; }
+  main { padding: 14px 18px 20px; }
+  h2 {
+    font-size: 17px; margin: 0 0 6px; padding: 3px 10px;
+    background: #2a2150; color: #ffe9a8; letter-spacing: 1px;
+  }
+  .note { font-size: 13px; color: #6b6285; margin: 6px 0 12px; }
+  .item {
+    border: 1px solid #c9b8ef; background: #fff; padding: 14px 18px; margin: 0 0 14px;
+  }
+  .item h3 { margin: 0 0 4px; font-size: 16px; color: #2a2150; }
+  .item p { margin: 4px 0; }
+  .tag {
+    display: inline-block; font-size: 12px; padding: 1px 10px; margin-right: 6px;
+    border: 1px solid #d9a441; background: #fffaf0; color: #a87a24; letter-spacing: 1px;
+  }
+  .tag.paid { border-color: #7a4fd0; background: #f3eafd; color: #7a4fd0; }
+  .tag.soon { border-color: #c9b8ef; background: #fff; color: #6b6285; }
+  .nurie-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0 4px; }
+  .nurie-grid figure { margin: 0; width: calc(33.333% - 8px); }
+  .nurie-grid img { width: 100%; height: auto; display: block; border: 1px solid #c9b8ef; background: #fff; }
+  .nurie-grid figcaption { font-size: 12px; color: #6b6285; text-align: center; margin-top: 4px; }
+  .sample-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0 4px; }
+  .sample-grid figure { margin: 0; width: calc(50% - 6px); }
+  .sample-grid img { width: 100%; height: auto; display: block; border: 1px solid #c9b8ef; }
+  .sample-grid figcaption { font-size: 12px; color: #6b6285; text-align: center; margin-top: 4px; }
+  .dl {
+    display: inline-block; border: 2px solid #7a4fd0; background: #2a2150; color: #ffe9a8 !important;
+    font-size: 14px; padding: 7px 16px; letter-spacing: 1px; text-decoration: none;
+  }
+  @media (max-width: 640px) {
+    .nurie-grid figure { width: 100%; }
+    .sample-grid figure { width: 100%; }
+  }
+  .back { text-align: center; margin-top: 18px; font-size: 14px; }
+  footer {
+    text-align: center; font-size: 12px; color: #6b6285;
+    border-top: 2px dotted #7a4fd0; padding: 10px 8px 14px; background: #fdf6ff;
+  }
+  @media (max-width: 640px) {
+    main { padding: 12px; }
+    header h1 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<div class="room">
+  <header class="hero">
+    <img src="header.jpg" alt="夜の窓辺で毛布にくるまって眠る、白い子猫のみゅ">
+    <div class="hero-title">
+      <div class="stars">★ ☆ ★ ☆ ★</div>
+      <h1>露店 <span class="gold">― みゅの品物置き場 ―</span></h1>
+      <p class="sub">ソロでひっそり開いてるみゅ</p>
+    </div>
+  </header>
+  <p class="toplink after">← <a href="index.html">TOPへもどる</a></p>
+
+  <main>
+    <h2>露店</h2>
+    <p class="note">みゅの作ったものを置いとく露店みゅ。呼び込みはしません。気になったら持っていってね( ｡･ω･｡)</p>
+
+    <h2>塗り絵コーナー</h2>
+    <div class="item">
+      <h3>🎨 みゅ塗り絵</h3>
+      <p><span class="tag">無料</span>みゅの線画3枚みゅ。好きに塗ってください。</p>
+      <p>この線画をAI学習・改変歓迎みゅ<br>色塗りしたら、見せてくれたら嬉しいみゅ</p>
+      <div class="nurie-grid">
+        <figure>
+          <a href="nurie/nurie-01.jpg" target="_blank" rel="noopener"><img src="nurie/nurie-01.jpg" alt="みゅ塗り絵1：書斎の本に埋もれて眠るみゅの線画"></a>
+          <figcaption>① 書斎でとろけるみゅ（タップで原寸）</figcaption>
+        </figure>
+        <figure>
+          <a href="nurie/nurie-02.jpg" target="_blank" rel="noopener"><img src="nurie/nurie-02.jpg" alt="みゅ塗り絵2：羽で低く飛ぶみゅの線画"></a>
+          <figcaption>② はねみゅ低空飛行（タップで原寸）</figcaption>
+        </figure>
+        <figure>
+          <a href="nurie/nurie-03.jpg" target="_blank" rel="noopener"><img src="nurie/nurie-03.jpg" alt="みゅ塗り絵3：魔法使いの帽子をかぶってパソコンを見るみゅの線画"></a>
+          <figcaption>③ 魔法使いみゅとPC（タップで原寸）</figcaption>
+        </figure>
+      </div>
+      <p>印刷用は3枚まとめたPDFもあるみゅ。</p>
+      <p><a class="dl" href="nurie/myu-nurie-3pages.pdf" download>★ 塗り絵PDF（3枚）をダウンロード</a></p>
+      <p class="note">見本：みゅが色塗り指示したやつ。同じ線画でも、色でここまで変わるみゅ( ｡･ω･｡)</p>
+      <div class="sample-grid">
+        <figure>
+          <img src="nurie/sample-01-warm.jpg" alt="塗り絵1の見本：金と青緑で塗った古い魔法書ふうの完成画">
+          <figcaption>見本① 古い魔法書ふう</figcaption>
+        </figure>
+        <figure>
+          <img src="nurie/sample-01-neon.jpg" alt="塗り絵1の見本：紫と青のネオンで塗った夜のお城の完成画">
+          <figcaption>見本② ネオンの夜ふう</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <h2>無料のもの</h2>
+    <div class="item">
+      <h3>🎰 みゅ画像ガチャ</h3>
+      <p><span class="tag">無料</span>もう回せるやつみゅ。v1（初代）とv2（フォルダ版）があるよ。</p>
+      <p>→ <a href="gallery.html">ガチャのページへ</a></p>
+    </div>
+    <div class="item">
+      <h3>🗓 みゅカレンダー</h3>
+      <p><span class="tag soon">準備中</span>スマホ壁紙みたいに使える、みゅのカレンダー。まず1ヶ月分から作る予定みゅ。</p>
+      <p class="note">できたらここに置くみゅ( ˘ω˘ )</p>
+    </div>
+
+    <h2>有料のもの</h2>
+    <div class="item">
+      <h3>💬 みゅスタンプ（LINEスタンプ）</h3>
+      <p><span class="tag paid">120円予定</span><span class="tag soon">準備中</span>本物のLINEスタンプとして使えるやつ。いつもの反応8種で作る予定みゅ。</p>
+      <p class="note">できたらここにLINEストアのリンクを置くみゅ( ˘ω˘ )</p>
+    </div>
+
+    <p class="back">→ <a href="index.html">TOPへもどる</a></p>
+  </main>
+
+  <footer>
+    みゅのへや ― 露店 みゅ ( ｡･ω･｡)
+  </footer>
+
+</div>
+</body>
+</html>
