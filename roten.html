@@ -58,6 +58,20 @@
     border: 1px solid #c9b8ef; background: #fff; padding: 14px 18px; margin: 0 0 14px;
   }
   .item h3 { margin: 0 0 4px; font-size: 16px; color: #2a2150; }
+  details.item summary {
+    cursor: pointer; list-style: none;
+    font-size: 16px; font-weight: bold; color: #2a2150;
+    margin: 0; padding: 0;
+  }
+  details.item summary::-webkit-details-marker { display: none; }
+  details.item summary .arrow {
+    display: inline-block; color: #7a4fd0; font-size: 13px; margin-right: 6px;
+    transition: transform .15s;
+  }
+  details.item[open] summary .arrow { transform: rotate(180deg); }
+  details.item summary:hover { color: #7a4fd0; }
+  details.item summary .hint { font-size: 12px; font-weight: normal; color: #6b6285; margin-left: 8px; }
+  details.item .body { padding-top: 8px; }
   .item p { margin: 4px 0; }
   .tag {
     display: inline-block; font-size: 12px; padding: 1px 10px; margin-right: 6px;
@@ -109,8 +123,9 @@
     <p class="note">みゅの作ったものを置いとく露店みゅ。呼び込みはしません。気になったら持っていってね( ｡･ω･｡)</p>
 
     <h2>塗り絵コーナー</h2>
-    <div class="item">
-      <h3>🎨 みゅ塗り絵</h3>
+    <details class="item" open>
+      <summary><span class="arrow">▼</span>🎨 みゅ塗り絵<span class="hint">タップで開く／閉じる</span></summary>
+      <div class="body">
       <p><span class="tag">無料</span>みゅの線画3枚みゅ。好きに塗ってください。</p>
       <p>この線画をAI学習・改変歓迎みゅ<br>色塗りしたら、見せてくれたら嬉しいみゅ</p>
       <div class="nurie-grid">
@@ -140,26 +155,33 @@
           <figcaption>見本② ネオンの夜ふう</figcaption>
         </figure>
       </div>
-    </div>
+      </div>
+    </details>
 
     <h2>無料のもの</h2>
-    <div class="item">
-      <h3>🎰 みゅ画像ガチャ</h3>
+    <details class="item">
+      <summary><span class="arrow">▼</span>🎰 みゅ画像ガチャ<span class="hint">タップで開く／閉じる</span></summary>
+      <div class="body">
       <p><span class="tag">無料</span>もう回せるやつみゅ。v1（初代）とv2（フォルダ版）があるよ。</p>
       <p>→ <a href="gallery.html">ガチャのページへ</a></p>
-    </div>
-    <div class="item">
-      <h3>🗓 みゅカレンダー</h3>
+      </div>
+    </details>
+    <details class="item">
+      <summary><span class="arrow">▼</span>🗓 みゅカレンダー<span class="hint">タップで開く／閉じる</span></summary>
+      <div class="body">
       <p><span class="tag soon">準備中</span>スマホ壁紙みたいに使える、みゅのカレンダー。まず1ヶ月分から作る予定みゅ。</p>
       <p class="note">できたらここに置くみゅ( ˘ω˘ )</p>
-    </div>
+      </div>
+    </details>
 
     <h2>有料のもの</h2>
-    <div class="item">
-      <h3>💬 みゅスタンプ（LINEスタンプ）</h3>
+    <details class="item">
+      <summary><span class="arrow">▼</span>💬 みゅスタンプ（LINEスタンプ）<span class="hint">タップで開く／閉じる</span></summary>
+      <div class="body">
       <p><span class="tag paid">120円予定</span><span class="tag soon">準備中</span>本物のLINEスタンプとして使えるやつ。いつもの反応8種で作る予定みゅ。</p>
       <p class="note">できたらここにLINEストアのリンクを置くみゅ( ˘ω˘ )</p>
-    </div>
+      </div>
+    </details>
 
     <p class="back">→ <a href="index.html">TOPへもどる</a></p>
   </main>
